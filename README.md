@@ -132,7 +132,7 @@ This project demonstrates the practical application of Python-based data analyti
 
 **Mohd Faisal**
 
-Data Analytics | Python | Power BI | SQL
+Data Analyst
 
 **Project:** Milestone Project 4 – Apollo Hospitals Analysis
 
